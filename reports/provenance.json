@@ -1,0 +1,90 @@
+{
+  "run": "model_v6_l63",
+  "s1_rows": 1732544,
+  "batches": 87,
+  "batch_size": 20000,
+  "config": {
+    "run": "model_v6_l63",
+    "train_size": 100000,
+    "dev_size": 10000,
+    "holdout_size": 10000,
+    "seed": 20260928,
+    "top_k": 60,
+    "max_df": 3000,
+    "tokens": 4,
+    "strategy": "v3",
+    "evaluate_holdout": false,
+    "estimators": 1000,
+    "leaves": 63,
+    "reuse_data_from": "model_v5_100k"
+  },
+  "decision": {
+    "threshold": 0.65,
+    "unique_targets": true,
+    "macro_f0_5": 0.9240698521110582,
+    "feature_names": [
+      "name_ratio",
+      "name_token_sort",
+      "name_token_set",
+      "name_partial",
+      "name_jw",
+      "name_edit",
+      "address_ratio",
+      "address_token_sort",
+      "address_token_set",
+      "address_partial",
+      "address_jw",
+      "address_edit",
+      "name_exact",
+      "address_exact",
+      "address_missing",
+      "name_jaccard",
+      "name_containment",
+      "address_jaccard",
+      "address_containment",
+      "number_jaccard",
+      "number_containment",
+      "number_conflict",
+      "number_missing",
+      "name_len_ratio",
+      "address_len_ratio",
+      "name_tokens_ratio",
+      "address_tokens_ratio",
+      "rare_name_weight",
+      "rare_address_weight",
+      "rare_name_hits",
+      "rare_address_hits",
+      "retrieval_score",
+      "source3",
+      "name_ascii_fold_ratio",
+      "address_ascii_fold_ratio",
+      "name_nonlatin_q",
+      "name_nonlatin_t",
+      "address_nonlatin_q",
+      "address_nonlatin_t",
+      "name_acronym_equal",
+      "name_multiset_overlap",
+      "address_multiset_overlap"
+    ],
+    "country_rules": {
+      "India": {
+        "link_threshold": 0.59,
+        "activation_threshold": 0.59,
+        "macro_f0_5": 0.8966942310070264
+      },
+      "US": {
+        "link_threshold": 0.63,
+        "activation_threshold": 0.72,
+        "macro_f0_5": 0.9449878063478186
+      },
+      "France": {
+        "link_threshold": 0.63,
+        "activation_threshold": 0.72,
+        "macro_f0_5": 0.9449878063478186
+      }
+    }
+  },
+  "model_sha256": "4b179db866a901a8417a98b7c957c6c51f4404ee50f673afa8aa50015379ac95",
+  "test_source1_bytes": 116641731,
+  "test_source1_mtime_ns": 1790453201935274600
+}

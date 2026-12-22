@@ -1,0 +1,10 @@
+{
+  "queries": 9000,
+  "preliminary_pairs": 106213825,
+  "model_candidate_pairs": 537486,
+  "seconds": 187.32527760000085,
+  "top_k": 60,
+  "max_reference_token_frequency": 3000,
+  "query_tokens_per_field": 4,
+  "pool": "ALL train S2 and S3 records"
+}

@@ -1,0 +1,479 @@
+{
+  "ground_truth": {
+    "rows": 2206821,
+    "total_positive_pairs": 7638365,
+    "match_count_histogram": {
+      "0": 123247,
+      "1": 119157,
+      "2": 375212,
+      "3": 530841,
+      "4": 484115,
+      "5": 321957,
+      "6": 164868,
+      "7": 63968,
+      "8": 18680,
+      "9": 4205,
+      "10": 534,
+      "11": 37
+    },
+    "source_mix": {
+      "both_S2_S3": 1776047,
+      "S3_only": 164498,
+      "singleton": 123247,
+      "S2_only": 143029
+    },
+    "positive_pairs_by_target_source": {
+      "S2": 3693619,
+      "S3": 3944746
+    },
+    "unique_positive_targets_by_source": {
+      "S3": 3944746,
+      "S2": 3693619
+    },
+    "repeated_target_assignments": 0,
+    "max_matches_per_s1": 11,
+    "mean_matches_per_s1": 3.4613
+  },
+  "sources": {
+    "train_s1": {
+      "rows": 2206821,
+      "countries": {
+        "US": 1323633,
+        "India": 883188
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {},
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {},
+      "non_ascii_address_by_country": {
+        "India": 554
+      },
+      "digit_name_by_country": {
+        "US": 34494,
+        "India": 1091
+      },
+      "digit_address_by_country": {
+        "US": 1323632,
+        "India": 806152
+      },
+      "name_length": {
+        "p0": 3,
+        "p25": 18,
+        "p50": 24,
+        "p75": 30,
+        "p90": 34,
+        "p95": 37,
+        "p99": 42.0,
+        "p100": 105,
+        "mean": 24.03
+      },
+      "address_length": {
+        "p0": 11,
+        "p25": 33,
+        "p50": 41,
+        "p75": 70,
+        "p90": 90,
+        "p95": 103,
+        "p99": 124.0,
+        "p100": 256,
+        "mean": 52.07
+      },
+      "unique_normalized_name_hashes": 1520684,
+      "unique_normalized_address_hashes": 2130172,
+      "unique_normalized_name_address_country_hashes": 2206821,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 0,
+      "training_labels_by_country": {
+        "US": {
+          "rows": 1323633,
+          "singletons": 73896,
+          "positive_pairs": 4578522
+        },
+        "India": {
+          "rows": 883188,
+          "singletons": 49351,
+          "positive_pairs": 3059843
+        }
+      }
+    },
+    "train_s2": {
+      "rows": 5034616,
+      "countries": {
+        "India": 2017799,
+        "US": 3016817
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {
+        "US": 111121,
+        "India": 57846
+      },
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {
+        "India": 562437,
+        "US": 202171
+      },
+      "non_ascii_address_by_country": {
+        "India": 478396,
+        "US": 57
+      },
+      "digit_name_by_country": {
+        "US": 193041,
+        "India": 62595
+      },
+      "digit_address_by_country": {
+        "India": 1842584,
+        "US": 2721091
+      },
+      "name_length": {
+        "p0": 2,
+        "p25": 19.0,
+        "p50": 25.0,
+        "p75": 31.0,
+        "p90": 37.0,
+        "p95": 40.0,
+        "p99": 48.0,
+        "p100": 104,
+        "mean": 25.1
+      },
+      "address_length": {
+        "p0": 0,
+        "p25": 30.0,
+        "p50": 37.0,
+        "p75": 61.0,
+        "p90": 83.0,
+        "p95": 96.0,
+        "p99": 118.0,
+        "p100": 249,
+        "mean": 46.23
+      },
+      "unique_normalized_name_hashes": 4025056,
+      "unique_normalized_address_hashes": 4286077,
+      "unique_normalized_name_address_country_hashes": 4966697,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 168967
+    },
+    "train_s3": {
+      "rows": 5285603,
+      "countries": {
+        "US": 3170056,
+        "India": 2115547
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {
+        "India": 64948,
+        "US": 110968
+      },
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {
+        "US": 215565,
+        "India": 391172
+      },
+      "non_ascii_address_by_country": {
+        "India": 476536,
+        "US": 52
+      },
+      "digit_name_by_country": {
+        "US": 199652,
+        "India": 71195
+      },
+      "digit_address_by_country": {
+        "US": 2894131,
+        "India": 1905166
+      },
+      "name_length": {
+        "p0": 2,
+        "p25": 18.0,
+        "p50": 25,
+        "p75": 31.0,
+        "p90": 37.0,
+        "p95": 42.0,
+        "p99": 50.0,
+        "p100": 123,
+        "mean": 25.2
+      },
+      "address_length": {
+        "p0": 0,
+        "p25": 35.0,
+        "p50": 42,
+        "p75": 54.0,
+        "p90": 77.0,
+        "p95": 91.0,
+        "p99": 115.0,
+        "p100": 240,
+        "mean": 46.71
+      },
+      "unique_normalized_name_hashes": 4280399,
+      "unique_normalized_address_hashes": 4616044,
+      "unique_normalized_name_address_country_hashes": 5235066,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 175916
+    },
+    "test_s1": {
+      "rows": 1732544,
+      "countries": {
+        "US": 663106,
+        "France": 259452,
+        "India": 809986
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {},
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {
+        "France": 40789
+      },
+      "non_ascii_address_by_country": {
+        "France": 73335,
+        "India": 465
+      },
+      "digit_name_by_country": {
+        "US": 17142,
+        "India": 1063,
+        "France": 2002
+      },
+      "digit_address_by_country": {
+        "US": 663105,
+        "France": 258363,
+        "India": 739238
+      },
+      "name_length": {
+        "p0": 3,
+        "p25": 18.0,
+        "p50": 24.0,
+        "p75": 29.0,
+        "p90": 34.0,
+        "p95": 36.0,
+        "p99": 42.0,
+        "p100": 92,
+        "mean": 23.84
+      },
+      "address_length": {
+        "p0": 11,
+        "p25": 36.0,
+        "p50": 50.0,
+        "p75": 74.0,
+        "p90": 93.0,
+        "p95": 105.0,
+        "p99": 126.0,
+        "p100": 268,
+        "mean": 57.21
+      },
+      "unique_normalized_name_hashes": 1228140,
+      "unique_normalized_address_hashes": 1673951,
+      "unique_normalized_name_address_country_hashes": 1732543,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 0
+    },
+    "test_s2": {
+      "rows": 4887273,
+      "countries": {
+        "India": 2312565,
+        "France": 703378,
+        "US": 1871330
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {
+        "India": 52764,
+        "US": 55107,
+        "France": 21537
+      },
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {
+        "France": 172617,
+        "India": 638614,
+        "US": 116927
+      },
+      "non_ascii_address_by_country": {
+        "France": 169163,
+        "India": 551461,
+        "US": 41
+      },
+      "digit_name_by_country": {
+        "US": 115616,
+        "India": 66575,
+        "France": 7818
+      },
+      "digit_address_by_country": {
+        "France": 655185,
+        "US": 1722639,
+        "India": 2151419
+      },
+      "name_length": {
+        "p0": 2,
+        "p25": 19,
+        "p50": 25,
+        "p75": 32,
+        "p90": 38.0,
+        "p95": 42.0,
+        "p99": 49.0,
+        "p100": 102,
+        "mean": 25.7
+      },
+      "address_length": {
+        "p0": 0,
+        "p25": 32,
+        "p50": 43,
+        "p75": 67,
+        "p90": 87.0,
+        "p95": 99.0,
+        "p99": 120.0,
+        "p100": 269,
+        "mean": 50.41
+      },
+      "unique_normalized_name_hashes": 4006338,
+      "unique_normalized_address_hashes": 4150695,
+      "unique_normalized_name_address_country_hashes": 4830957,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 129408
+    },
+    "test_s3": {
+      "rows": 5082316,
+      "countries": {
+        "India": 2405000,
+        "France": 731615,
+        "US": 1945701
+      },
+      "missing_name_by_country": {},
+      "missing_address_by_country": {
+        "France": 21541,
+        "India": 59240,
+        "US": 55317
+      },
+      "missing_both_by_country": {},
+      "non_ascii_name_by_country": {
+        "India": 437903,
+        "France": 175185,
+        "US": 124427
+      },
+      "non_ascii_address_by_country": {
+        "India": 551274,
+        "France": 177914,
+        "US": 34
+      },
+      "digit_name_by_country": {
+        "US": 118172,
+        "India": 76204,
+        "France": 8094
+      },
+      "digit_address_by_country": {
+        "India": 2209689,
+        "France": 683217,
+        "US": 1807917
+      },
+      "name_length": {
+        "p0": 2,
+        "p25": 19.0,
+        "p50": 25.0,
+        "p75": 32.0,
+        "p90": 38.0,
+        "p95": 42.0,
+        "p99": 50.0,
+        "p100": 103,
+        "mean": 25.66
+      },
+      "address_length": {
+        "p0": 0,
+        "p25": 35.0,
+        "p50": 43.0,
+        "p75": 59.0,
+        "p90": 81.0,
+        "p95": 94.0,
+        "p99": 117.0,
+        "p100": 267,
+        "mean": 48.74
+      },
+      "unique_normalized_name_hashes": 4212813,
+      "unique_normalized_address_hashes": 4416395,
+      "unique_normalized_name_address_country_hashes": 5040416,
+      "empty_normalized_names": 0,
+      "empty_normalized_addresses": 136098
+    }
+  },
+  "positive_pair_sample": {
+    "requested_pairs": 100000,
+    "available_pairs": 100000,
+    "sample_by_s1_country": {
+      "US": 59959,
+      "India": 40041
+    },
+    "rates": {
+      "same_country": 1.0,
+      "exact_normalized_name": 0.2187,
+      "exact_normalized_address": 0.0829,
+      "exact_name_or_address": 0.2881,
+      "any_name_token_overlap": 0.8558,
+      "any_address_token_overlap": 0.9546,
+      "any_name_or_address_token_overlap": 0.9999,
+      "shared_address_number_token": 0.7862,
+      "name_char3_ge_0.1": 0.9096,
+      "address_char3_ge_0.1": 0.9476,
+      "either_char3_ge_0.1": 0.9985,
+      "name_char3_ge_0.2": 0.896,
+      "address_char3_ge_0.2": 0.9187,
+      "either_char3_ge_0.2": 0.9925,
+      "name_char3_ge_0.3": 0.8677,
+      "address_char3_ge_0.3": 0.871,
+      "either_char3_ge_0.3": 0.9811,
+      "name_char3_ge_0.4": 0.8217,
+      "address_char3_ge_0.4": 0.8063,
+      "either_char3_ge_0.4": 0.9632,
+      "name_char3_ge_0.5": 0.7513,
+      "address_char3_ge_0.5": 0.7118,
+      "either_char3_ge_0.5": 0.929,
+      "name_char3_ge_0.6": 0.6412,
+      "address_char3_ge_0.6": 0.5661,
+      "either_char3_ge_0.6": 0.8538,
+      "name_char3_ge_0.7": 0.5075,
+      "address_char3_ge_0.7": 0.4043,
+      "either_char3_ge_0.7": 0.7233,
+      "name_char3_ge_0.8": 0.3675,
+      "address_char3_ge_0.8": 0.2364,
+      "either_char3_ge_0.8": 0.5324
+    },
+    "similarity_distributions": {
+      "name_token_jaccard": {
+        "p0": 0.0,
+        "p25": 0.5,
+        "p50": 0.6667,
+        "p75": 1.0,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "p100": 1.0,
+        "mean": 0.6164
+      },
+      "address_token_jaccard": {
+        "p0": 0.0,
+        "p25": 0.4286,
+        "p50": 0.625,
+        "p75": 0.7857,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "p100": 1.0,
+        "mean": 0.5954
+      },
+      "name_char3_jaccard": {
+        "p0": 0.0,
+        "p25": 0.5,
+        "p50": 0.7,
+        "p75": 0.8966,
+        "p90": 1.0,
+        "p95": 1.0,
+        "p99": 1.0,
+        "p100": 1.0,
+        "mean": 0.6547
+      },
+      "address_char3_jaccard": {
+        "p0": 0.0,
+        "p25": 0.4595,
+        "p50": 0.6389,
+        "p75": 0.7887,
+        "p90": 0.9348,
+        "p95": 1.0,
+        "p99": 1.0,
+        "p100": 1.0,
+        "mean": 0.6079
+      }
+    }
+  }
+}

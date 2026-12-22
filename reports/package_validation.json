@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-02",
+  "unit_tests_passed": 7,
+  "full_retraining_rerun": false,
+  "full_87_batch_inference_rerun": false,
+  "byte_identity_against_both_original_copies": {
+    "matching_results.tsv": "1b35060334e0e718aae7eca30f3d75e97d34d3331f00837af926a24fc7ca252f",
+    "candidate_pairs.tsv": "d2794801a7674df0f01615ec8ee883f30c2995bb228198155ee31ad113feb6ae"
+  },
+  "standalone_cli_fixture": {
+    "passed": true,
+    "countries": [
+      "US",
+      "France",
+      "India"
+    ],
+    "s1_rows": 3
+  },
+  "standalone_cli_resume": true,
+  "real_test_subset_reproduction": {
+    "passed": true,
+    "s1_queries": 32,
+    "full_target_pool": 9969589,
+    "candidate_pairs": 1277,
+    "accepted_pairs": 108,
+    "candidate_sets_equal": true,
+    "accepted_sets_equal_before_global_uniqueness": true
+  },
+  "full_output_audit": {
+    "matching_results": {
+      "rows": 1732544,
+      "duplicate_s1": 0,
+      "missing_s1": 0,
+      "unknown_s1": 0,
+      "empty_rows": 124594,
+      "links": 5315498,
+      "duplicate_links": 0,
+      "unknown_targets": 0
+    },
+    "candidate_pairs": {
+      "rows": 1732544,
+      "duplicate_s1": 0,
+      "missing_s1": 0,
+      "unknown_s1": 0,
+      "empty_rows": 103,
+      "links": 72501565,
+      "duplicate_links": 0,
+      "unknown_targets": 0
+    },
+    "matches_outside_candidates": 0,
+    "passed": true,
+    "errors": []
+  }
+}

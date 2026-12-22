@@ -1,0 +1,16 @@
+{
+  "countries": {
+    "India": {
+      "link_threshold": 0.58,
+      "activation_threshold": 0.58,
+      "macro_f0_5": 0.8921144812358409
+    },
+    "US": {
+      "link_threshold": 0.71,
+      "activation_threshold": 0.75,
+      "macro_f0_5": 0.9409454047864733
+    }
+  },
+  "combined_macro_f0_5": 0.921227477856728,
+  "france_policy": "Use US thresholds: both use Latin-script business names; no labeled French records exist."
+}

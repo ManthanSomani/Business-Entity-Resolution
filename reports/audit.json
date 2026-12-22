@@ -1,0 +1,25 @@
+{
+  "matching_results": {
+    "rows": 1732544,
+    "duplicate_s1": 0,
+    "missing_s1": 0,
+    "unknown_s1": 0,
+    "empty_rows": 124594,
+    "links": 5315498,
+    "duplicate_links": 0,
+    "unknown_targets": 0
+  },
+  "candidate_pairs": {
+    "rows": 1732544,
+    "duplicate_s1": 0,
+    "missing_s1": 0,
+    "unknown_s1": 0,
+    "empty_rows": 103,
+    "links": 72501565,
+    "duplicate_links": 0,
+    "unknown_targets": 0
+  },
+  "matches_outside_candidates": 0,
+  "passed": true,
+  "errors": []
+}

@@ -1,0 +1,56 @@
+{
+  "macro_f0_5": 0.9237815992630789,
+  "entities": 10000,
+  "true_positive_links": 29619,
+  "false_positive_links": 797,
+  "false_negative_links": 4883,
+  "pair_precision": 0.9737966859547607,
+  "pair_recall": 0.8584719726392673,
+  "singleton_entities": 562,
+  "singleton_accuracy": 0.9163701067615658,
+  "non_singleton_macro_f0_5": 0.9242229278057628,
+  "exact_set_accuracy": 0.6111,
+  "blocking": {
+    "entities": 10000,
+    "true_positive_links": 31854,
+    "false_positive_links": 0,
+    "false_negative_links": 2648,
+    "pair_precision": 1.0,
+    "pair_recall": 0.9232508260390702,
+    "singleton_entities": 562,
+    "singleton_accuracy": 1.0,
+    "non_singleton_macro_f0_5": 0.9674569956810495,
+    "exact_set_accuracy": 0.807,
+    "oracle_macro_f0_5": 0.9692859125237745,
+    "no_candidates_entities": 1,
+    "average_candidates": 41.7749
+  },
+  "by_country": {
+    "India": {
+      "macro_f0_5": 0.8935644452275543,
+      "entities": 3904,
+      "true_positive_links": 11092,
+      "false_positive_links": 453,
+      "false_negative_links": 2439,
+      "pair_precision": 0.960762234733651,
+      "pair_recall": 0.8197472470623014,
+      "singleton_entities": 229,
+      "singleton_accuracy": 0.8471615720524017,
+      "non_singleton_macro_f0_5": 0.8964559439913937,
+      "exact_set_accuracy": 0.5274077868852459
+    },
+    "US": {
+      "macro_f0_5": 0.943133267464307,
+      "entities": 6096,
+      "true_positive_links": 18527,
+      "false_positive_links": 344,
+      "false_negative_links": 2444,
+      "pair_precision": 0.9817709713316729,
+      "pair_recall": 0.8834581088169376,
+      "singleton_entities": 333,
+      "singleton_accuracy": 0.963963963963964,
+      "non_singleton_macro_f0_5": 0.941929619722786,
+      "exact_set_accuracy": 0.6646981627296588
+    }
+  }
+}

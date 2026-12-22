@@ -1,0 +1,12 @@
+{
+  "run": "baseline_v2",
+  "train_size": 6000,
+  "dev_size": 1500,
+  "holdout_size": 1500,
+  "seed": 20260927,
+  "top_k": 60,
+  "max_df": 3000,
+  "tokens": 4,
+  "strategy": "v2",
+  "evaluate_holdout": false
+}

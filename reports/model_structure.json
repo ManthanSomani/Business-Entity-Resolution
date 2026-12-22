@@ -1,0 +1,11 @@
+{
+  "sha256": "4b179db866a901a8417a98b7c957c6c51f4404ee50f673afa8aa50015379ac95",
+  "trees": 1000,
+  "maximum_leaves_per_tree": 63,
+  "total_leaves": 63000,
+  "total_internal_split_nodes": 62000,
+  "features": 42,
+  "pretrained_checkpoint": false,
+  "training_library": "LightGBM 4.7.0",
+  "library_license": "MIT"
+}

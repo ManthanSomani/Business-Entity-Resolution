@@ -1,0 +1,12 @@
+{
+  "run": "model_v5_100k",
+  "train_size": 100000,
+  "dev_size": 10000,
+  "holdout_size": 10000,
+  "seed": 20260928,
+  "top_k": 60,
+  "max_df": 3000,
+  "tokens": 4,
+  "strategy": "v3",
+  "evaluate_holdout": false
+}
